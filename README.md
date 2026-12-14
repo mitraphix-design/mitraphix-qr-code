@@ -13,6 +13,14 @@ Built by **[Mitraphix Design](https://gitlab.com/mitraphix)**, this tool is opti
 
 ---
 
+## 🎬 Video Demonstration
+
+[![Mitraphix QR Code Video Demonstration](https://img.youtube.com/vi/pi7Upk6A8E4/hqdefault.jpg)](https://youtu.be/pi7Upk6A8E4)
+
+Click the thumbnail above to watch the demonstration on YouTube.
+
+---
+
 ## 🚀 Core Technical Highlights
 
 * **Pure Vector Generation:** Generates perfect, row-run optimized vector rectangles in Illustrator without relying on pixelated image tracing or external web APIs.
